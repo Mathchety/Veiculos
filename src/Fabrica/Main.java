@@ -29,6 +29,7 @@ public class Main {
         cg150.acelerar();
         cg150.acelerar(80);
         cg150.freiar();
+        cg150.freiar();
 
 
     }
